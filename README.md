@@ -3,7 +3,7 @@ Export daily motion videos &amp; live streams to m3u file
 
 ## Requirements
 Python <br>
-requests moduel ```pip instal requests```
+requests module ```pip instal requests```
 
 ## How to use
 Change/add the channels you want to export in dailymotion.xml - see the examples already in the file <br>
